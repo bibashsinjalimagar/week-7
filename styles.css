@@ -1,0 +1,69 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #333;
+  padding: 12px 0;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li {
+  margin: 0 20px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* FIXED: Force side-by-side */
+.card-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;        /* prevents stacking */
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  padding: 20px;
+  width: 300px;             /* IMPORTANT */
+  text-align: center;
+  border-radius: 12px;
+  border: 2px solid #333;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  flex-shrink: 0;           /* prevents shrinking */
+}
+
+/* Image */
+.card-image {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Text */
+.card h1 {
+  margin: 15px 0 10px;
+}
+
+.card-info p {
+  margin: 5px 0;
+  color: #555;
+}
